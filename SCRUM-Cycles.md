@@ -1,7 +1,7 @@
 # SCRUM Cycle Week 1 goals:
 Frontend: 
 Main menu with all options: 
- - Start New Game, Load Game, Options, Quit
+Start New Game, Load Game, Options, Quit
 Test case: Do all the buttons work?
 Test case: if you click the button is there a visual feedback? does the button? work it load the scene after the button is pressed?
 Test case: Does the 
