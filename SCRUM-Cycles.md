@@ -1,5 +1,6 @@
 # SCRUM Cycle Week 1 goals:
 Frontend: 
+
 Main menu with all options: 
 Start New Game, Load Game, Options, Quit
 Test case: Do all the buttons work?
@@ -10,6 +11,7 @@ Test Case: Does the Pause Menu actually stop player inputs from moving the chara
 Test Case: The buttons of the Pause Menu work?
 Test Case: When returning to the main menu, the player and the room they are in are unloaded?
 Test Case: Is there visual feedback for what option is selected
+
 Player movement
 Dependency: Keybinds must be set up to an extent
 Test Case: A right-facing sprite can be seen in the Test (Basic) Room Scene
@@ -19,11 +21,13 @@ Test Case: When the user inputs multiple inputs at the same time, the player wil
 Test Case: When the character is not moving, the “idle” or appropriate animation (sprite frames) is displayed.
 Test Case: When the character is moving, the “walking” or appropriate animation is displayed.
 all main menu buttons lead to a new window
+
 Backend:
 Character movement
 Test Case: Pressing keybinds to move up, left, right, or down should move the character node to the corresponding direction by pressing a key.
 Test Case: Holding directional input moves the character at a constant linear speed.
 Test Case: Releasing directional input stops the character.
+
 Player save structure
 Test Case: can the player change their data?
 Keybinds
@@ -32,10 +36,12 @@ Test Case: Clicking on a keybind button and then the user pressing a key will ch
 Test Case: Entering an existing key already binded to an action will not be accepted.
 Test Case: Entering a key to be binded removes the previous keybind.
 Test Case: Pressing a keybind button blocks other buttons from being pressed.
+
 VFX:
 Sprite sheets for player
 Test Case: Player’s base sprites and animations are created.
 Test Case: Player character/object has access to the player sprite sheet, and can change which sprite frame is being displayed.
+
 Basic room scene
 Application Dev:
 Game/system settings in main menu/pause menu include: brightness, sound/volume slider, resolution.
@@ -43,8 +49,10 @@ Sound
 Test Case: The volume slider at 0 (left-most position) will not output any sound.
 Test Case: The volume slider at 100 (right-most position) will output max volume.
 Test Case: Slider positions and values translate linearly.
+
 Brightness
 Test Case: Brightness slider at 0 and 100 will have dimmest and brightest visuals respectively while still allowing features to be distinguishable.
+
 Resolution
 Test Case: Resolution scales with window size, 640x360 should have the same elements and information as 1280x720.
 Test Case: All resolutions/window sizes are accessible within a dropdown menu.
@@ -73,10 +81,12 @@ new game will overwrite the slot with a default slot file.
 load game loads the slot with the current data the user has.
 spawn in a random room.
 exit button from main menu opens an "are you sure?" panel to quit the application.
+
 Backend: 
 enemy npc, loads with random weapon/element. Enemy loads at random, either a sword or fire-infused sword, and random enemy sprite appearance.
 rooms, weapons, spells, equipment, and NPCs are stored in a folder somewhere so the Frontend can use them. In organized fashion.
 Combat mechanics (combat calculations, hit detection, sword combat, fire spell combat from fire infused sword)
+
 VFX: 
 King Sharko Sprite
 An idle animation exists for this boss
@@ -87,8 +97,6 @@ Forgotten Farm room Scene (darkworld)
 A simple room design has been made to represent the farm
 Decorative sprites exist to add more “character” to the scene
 Example: Crops/Flowers associated with Death (This is the Dark World, after all)
-
-
 Dodge 
 Sword
 Spritework exists for the sword itself
